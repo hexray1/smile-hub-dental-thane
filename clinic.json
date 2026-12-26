@@ -1,0 +1,203 @@
+{
+  "slug": "smile-hub-dental-thane",
+  "name": "The Smile Hub Dental and Orthodontic Clinic",
+  "short_name": "The Smile Hub",
+  "brand_mark": "S",
+  "tagline": "Dental & Orthodontic Clinic · Thane West",
+  "city": "Thane",
+  "area": "Khopat, Kolbad Road, Thane West",
+  "state": "Maharashtra",
+  "pincode": "400601",
+  "address": "Shop No. 3, Rajshree Tower, Kolbad Road, Near Pratap Cinema, Khopat, Thane West, Thane, Maharashtra 400601",
+  "landmark": "Near Pratap Cinema, Kolbad Road, Khopat",
+  "phone_display": "075063 77567",
+  "phone_tel": "+917506377567",
+  "whatsapp": null,
+  "email": null,
+  "rating": 4.9,
+  "review_count": 712,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Smile+Hub+Dental+and+Orthodontic+Clinic+Kolbad+Road+Thane",
+  "maps_embed": null,
+  "site_url": "https://smile-hub-dental-thane.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "10:00 AM – 10:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "hours_summary": "Mon–Sat 10 AM–10 PM · Sunday closed",
+  "open_hours": {
+    "1": [
+      [
+        10,
+        22
+      ]
+    ],
+    "2": [
+      [
+        10,
+        22
+      ]
+    ],
+    "3": [
+      [
+        10,
+        22
+      ]
+    ],
+    "4": [
+      [
+        10,
+        22
+      ]
+    ],
+    "5": [
+      [
+        10,
+        22
+      ]
+    ],
+    "6": [
+      [
+        10,
+        22
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Ajay Panicker",
+    "role": "Orthodontist (Braces Specialist)",
+    "qualifications": "MDS – Orthodontics, BDS",
+    "bio": [
+      "Dr. Ajay Panicker leads orthodontic care at The Smile Hub Dental and Orthodontic Clinic in Khopat, Thane West. Public listings describe him as a braces specialist, with Dr. Tripti Panicker supporting smile designing and cosmetic dentistry at the clinic.",
+      "Patients reviewing the clinic mention clear step-by-step explanations during treatment, including root canal care, and knowledgeable guidance from both doctors."
+    ],
+    "focus": [
+      "Braces & Orthodontics",
+      "Smile Designing",
+      "Cosmetic Dentistry",
+      "Root Canal Treatment"
+    ]
+  },
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "services_listed": [
+    "braces-aligners",
+    "cosmetic-smile-design",
+    "root-canal"
+  ],
+  "facilities": [],
+  "consult_fee": "₹200",
+  "accent": {
+    "accent": "#0e7c86",
+    "accent_d": "#0a5a62",
+    "accent_soft": "#e2f2f3",
+    "ink": "#0a1e22",
+    "ink_2": "#12333a",
+    "glow": "rgba(14,124,134,.22)"
+  },
+  "images": {
+    "hero": "real-01.jpg",
+    "about": "3845125.jpg",
+    "doctor": "4269361.jpg",
+    "gallery": [
+      "real-01.jpg",
+      "3845624.jpg",
+      "3845189.jpg",
+      "4269370.jpg",
+      "6627562.jpg",
+      "6502306.jpg",
+      "3845548.jpg",
+      "4269361.jpg",
+      "3845125.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Braces and smiles,",
+      "planned with *specialist care* in Thane"
+    ],
+    "hero_sub": "The Smile Hub Dental and Orthodontic Clinic at Khopat, near Pratap Cinema, brings orthodontic planning by Dr. Ajay Panicker together with smile-designing and cosmetic care by Dr. Tripti Panicker.",
+    "why_intro": "An orthodontics-led clinic on Kolbad Road where alignment, appearance and everyday dental health are planned together.",
+    "why_points": [
+      [
+        "Orthodontist-led planning",
+        "Braces treatment is led by Dr. Ajay Panicker, MDS in Orthodontics, so alignment decisions start with specialist diagnosis."
+      ],
+      [
+        "Smile design support",
+        "Dr. Tripti Panicker focuses on smile designing and cosmetic dentistry for the finishing details of your smile."
+      ],
+      [
+        "Long, simple hours",
+        "Open Monday to Saturday, 10 AM to 10 PM, making visits easier around school, college and office schedules."
+      ],
+      [
+        "Explained at every step",
+        "Reviewers specifically mention that procedures are explained clearly before and during treatment."
+      ]
+    ],
+    "about_intro": "A Thane West clinic built around straight teeth and confident smiles.",
+    "about_paras": [
+      "The Smile Hub Dental and Orthodontic Clinic is located at Shop No. 3, Rajshree Tower on Kolbad Road, Khopat, near Pratap Cinema in Thane West.",
+      "The clinic is led by orthodontist Dr. Ajay Panicker, with Dr. Tripti Panicker providing smile designing and cosmetic dentistry. Together they cover the full journey from aligning teeth to refining how the final smile looks.",
+      "With a 4.9-star Google rating across 712 reviews, the clinic is known among patients for knowledgeable care and clear explanations. Call 075063 77567 to confirm your appointment and current timings."
+    ],
+    "doctor_intro": "Dr. Ajay Panicker is an MDS orthodontist and braces specialist; Dr. Tripti Panicker supports smile designing and cosmetic dentistry at the clinic.",
+    "journey_intro": "From first consultation on Kolbad Road to your final retainer or restoration, every stage is explained before it begins.",
+    "reviews_intro": "Real Google review highlights for The Smile Hub, Thane.",
+    "location_note": "Find us at Rajshree Tower, Kolbad Road, Khopat — near Pratap Cinema in Thane West. Tap Directions for the exact route.",
+    "footer_about": "The Smile Hub Dental and Orthodontic Clinic, Khopat, Thane West — orthodontics, smile designing and cosmetic dentistry by Dr. Ajay and Dr. Tripti Panicker.",
+    "cta_title": "Ready to straighten your smile in Thane?",
+    "cta_sub": "Call The Smile Hub on 075063 77567, Monday to Saturday between 10 AM and 10 PM.",
+    "seo_title": "The Smile Hub Dental and Orthodontic Clinic, Thane West | Braces Specialist",
+    "seo_desc": "The Smile Hub Dental and Orthodontic Clinic, Khopat, Thane West. Dr. Ajay Panicker MDS Orthodontics, Dr. Tripti Panicker smile design. Rated 4.9 from 712 Google reviews. Call 075063 77567."
+  },
+  "reviews": [
+    {
+      "name": "Shilpa Chavan",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "I had an excellent experience during my root canal treatment. Dr. Ajay was highly professional, patient, and explained every step of the procedure."
+    },
+    {
+      "name": "raghus vajha",
+      "stars": 5,
+      "treatment": "Dental Treatment",
+      "text": "Dr Ajay and Dr Tripti are very knowledgeable and provide very advance type of dental treatment."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is The Smile Hub Dental and Orthodontic Clinic located?",
+      "Shop No. 3, Rajshree Tower, Kolbad Road, near Pratap Cinema, Khopat, Thane West, Thane 400601."
+    ],
+    [
+      "Who treats patients at The Smile Hub?",
+      "Dr. Ajay Panicker, MDS in Orthodontics and braces specialist, leads the clinic, with Dr. Tripti Panicker providing smile designing and cosmetic dentistry."
+    ],
+    [
+      "What are the clinic hours?",
+      "Monday to Saturday, 10:00 AM to 10:00 PM. Sunday is closed as per the Google listing; please call to confirm before visiting."
+    ],
+    [
+      "What is the consultation fee?",
+      "Public listings show a consultation fee of ₹200. Please confirm the current fee when you call 075063 77567."
+    ],
+    [
+      "Does the clinic provide braces for adults and children?",
+      "Yes, the clinic provides orthodontic treatment including braces. The right appliance depends on your bite and alignment, which Dr. Ajay will assess at consultation."
+    ],
+    [
+      "How do I book an appointment?",
+      "Call 075063 77567 during clinic hours, Monday to Saturday 10 AM to 10 PM."
+    ]
+  ]
+}
